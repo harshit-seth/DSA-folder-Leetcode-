@@ -371,6 +371,7 @@ My personal collection of LeetCode problem solutions.
 | [0658-find-k-closest-elements](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0704-binary-search) |
 | [1187-make-array-strictly-increasing](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/1187-make-array-strictly-increasing) |
+| [1201-ugly-number-iii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1201-ugly-number-iii) |
 | [1382-balance-a-binary-search-tree](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/1382-balance-a-binary-search-tree) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -726,6 +727,7 @@ My personal collection of LeetCode problem solutions.
 | [0836-rectangle-overlap](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1140-stone-game-ii) |
+| [1201-ugly-number-iii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1201-ugly-number-iii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1352-product-of-the-last-k-numbers](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1352-product-of-the-last-k-numbers) |
@@ -1230,6 +1232,7 @@ My personal collection of LeetCode problem solutions.
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3312-sorted-gcd-pair-queries) |
@@ -1267,6 +1270,7 @@ My personal collection of LeetCode problem solutions.
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -1363,4 +1367,20 @@ My personal collection of LeetCode problem solutions.
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
