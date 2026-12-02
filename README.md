@@ -552,6 +552,7 @@ My personal collection of LeetCode problem solutions.
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1021-remove-outermost-parentheses) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1096-brace-expansion-ii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -730,6 +731,7 @@ My personal collection of LeetCode problem solutions.
 | [0788-rotated-digits](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0877-stone-game) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1140-stone-game-ii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1201-ugly-number-iii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -1381,10 +1383,12 @@ My personal collection of LeetCode problem solutions.
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1201-ugly-number-iii) |
 ## Inclusion-Exclusion Principle
 |  |
