@@ -629,6 +629,7 @@ My personal collection of LeetCode problem solutions.
 | [3863-minimum-operations-to-sort-a-string](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3983-subsequence-after-one-replacement) |
 ## Counting
 |  |
 | ------- |
@@ -911,6 +912,7 @@ My personal collection of LeetCode problem solutions.
 | [3794-reverse-string-prefix](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3794-reverse-string-prefix) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
