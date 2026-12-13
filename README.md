@@ -264,6 +264,7 @@ My personal collection of LeetCode problem solutions.
 | [3721-longest-balanced-subarray-ii](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/3721-longest-balanced-subarray-ii) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
@@ -357,6 +358,7 @@ My personal collection of LeetCode problem solutions.
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -795,6 +797,7 @@ My personal collection of LeetCode problem solutions.
 | [3658-gcd-of-odd-and-even-sums](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3666-minimum-operations-to-equalize-binary-string](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/3666-minimum-operations-to-equalize-binary-string) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
@@ -970,6 +973,7 @@ My personal collection of LeetCode problem solutions.
 | [3661-maximum-walls-destroyed-by-robots](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/3661-maximum-walls-destroyed-by-robots) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3947-maximum-number-of-items-from-sale-ii) |
