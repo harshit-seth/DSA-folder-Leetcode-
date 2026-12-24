@@ -764,6 +764,7 @@ My personal collection of LeetCode problem solutions.
 | [0202-happy-number](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0319-bulb-switcher) |
 | [0400-nth-digit](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0400-nth-digit) |
 | [0441-arranging-coins](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -1479,4 +1480,8 @@ My personal collection of LeetCode problem solutions.
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
