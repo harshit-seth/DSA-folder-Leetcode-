@@ -35,6 +35,7 @@ My personal collection of LeetCode problem solutions.
 | [0094-binary-tree-inorder-traversal](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0094-binary-tree-inorder-traversal) |
 | [0110-balanced-binary-tree](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0110-balanced-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0199-binary-tree-right-side-view) |
+| [0672-bulb-switcher-ii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0672-bulb-switcher-ii) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1192-critical-connections-in-a-network](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/1192-critical-connections-in-a-network) |
 | [1202-smallest-string-with-swaps](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1202-smallest-string-with-swaps) |
@@ -773,6 +774,7 @@ My personal collection of LeetCode problem solutions.
 | [0507-perfect-number](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0672-bulb-switcher-ii) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0788-rotated-digits](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0836-rectangle-overlap) |
@@ -848,6 +850,7 @@ My personal collection of LeetCode problem solutions.
 | [0231-power-of-two](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0268-missing-number) |
 | [0401-binary-watch](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0401-binary-watch) |
+| [0672-bulb-switcher-ii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0672-bulb-switcher-ii) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0868-binary-gap](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0868-binary-gap) |
 | [1009-complement-of-base-10-integer](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/1009-complement-of-base-10-integer) |
@@ -1025,6 +1028,7 @@ My personal collection of LeetCode problem solutions.
 | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0199-binary-tree-right-side-view) |
 | [0301-remove-invalid-parentheses](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
