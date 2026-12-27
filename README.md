@@ -652,6 +652,7 @@ My personal collection of LeetCode problem solutions.
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3983-subsequence-after-one-replacement) |
 ## Counting
@@ -843,6 +844,7 @@ My personal collection of LeetCode problem solutions.
 | [3875-construct-uniform-parity-array-i](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -899,6 +901,7 @@ My personal collection of LeetCode problem solutions.
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3842-toggle-light-bulbs](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
