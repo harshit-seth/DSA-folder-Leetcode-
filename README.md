@@ -81,6 +81,7 @@ My personal collection of LeetCode problem solutions.
 | [0042-trapping-rain-water](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0066-plus-one) |
@@ -434,6 +435,7 @@ My personal collection of LeetCode problem solutions.
 | [0030-substring-with-concatenation-of-all-words](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0036-valid-sudoku](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0037-sudoku-solver) |
+| [0049-group-anagrams](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0142-linked-list-cycle-ii) |
@@ -566,6 +568,7 @@ My personal collection of LeetCode problem solutions.
 | [0030-substring-with-concatenation-of-all-words](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0038-count-and-say) |
+| [0049-group-anagrams](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0067-add-binary) |
 | [0115-distinct-subsequences](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0115-distinct-subsequences) |
@@ -958,6 +961,7 @@ My personal collection of LeetCode problem solutions.
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/harshit-seth/DSA-folder-Leetcode-/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/harshitseth-1/Leetcode_Solutions-DSA-Folder-/tree/master/0169-majority-element) |
